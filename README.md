@@ -1,3 +1,10 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained by BitPay.**
+>
+> It is read-only and will not receive updates, bug fixes, or security fixes. Please do not start new integrations from this code.
+>
+> For currently supported integrations, see [eCommerce Plugins](https://developer.bitpay.com/docs/plugins) and [Libraries](https://developer.bitpay.com/docs/libraries). If you already use this code, we recommend moving to a supported integration.
+
 # Notice
 
 -----
@@ -5,10 +12,6 @@
 ##### If you have installed this plugin after 7/30/19 from GitHub, please recreate your API token
 
 -----
-
-This is a Community-supported project.
-
-If you are interested in becoming a maintainer of this project, please contact us at integrations@bitpay.com. Developers at BitPay will attempt to work along the new maintainers to ensure the project remains viable for the foreseeable future.
 
 # Description
 
